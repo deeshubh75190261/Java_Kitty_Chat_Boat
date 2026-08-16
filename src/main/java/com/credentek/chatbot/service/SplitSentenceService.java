@@ -223,7 +223,7 @@ public class SplitSentenceService {
 		Map<String, String> marathiMapWords = new HashMap<>();
 
 		try {
-			String filePath = "E:/Eclips Projects/Language_Files/MarathiMap.txt";
+			String filePath = "D:\\Laptop Backup\\Eclips\\Deepak_Workspace\\MarathiMap.txt";
 			FileInputStream fis = new FileInputStream(filePath);
 			InputStreamReader isr = new InputStreamReader(fis);
 			BufferedReader br = new BufferedReader(isr);
